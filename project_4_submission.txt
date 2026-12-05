@@ -1,4 +1,4 @@
-PartialCredit::T
+PartialCredit::F
 Q1::T
 Q2::T
 Q3::T
@@ -28,8 +28,8 @@ Q26::T
 Q27::T
 Q28::T
 Q29::T
-Q30::
-Q31::
+Q30::T
+Q31::T
 Q32::
 Q33::-0.325504
 Q34::16.614
